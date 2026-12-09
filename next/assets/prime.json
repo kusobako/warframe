@@ -1,5 +1,5 @@
 {
-  "updateDate": "Last Updated: 23 Sep 2026 15:24:53",
+  "updateDate": "Last Updated: 09 Dec 2026 15:09:08",
   "tables": [
     {
       "name": "Acceltra",
@@ -2213,13 +2213,13 @@
               "isInVault": true
             },
             {
-              "name": "Meso A1",
+              "name": "Lith S20",
               "rarity": "C",
               "isInVault": true
             },
             {
-              "name": "Meso E8",
-              "rarity": "UC",
+              "name": "Meso A1",
+              "rarity": "C",
               "isInVault": true
             },
             {
@@ -2253,11 +2253,6 @@
               "isInVault": true
             },
             {
-              "name": "Lith S20",
-              "rarity": "C",
-              "isInVault": true
-            },
-            {
               "name": "Meso P1",
               "rarity": "UC",
               "isInVault": true
@@ -2269,6 +2264,11 @@
             },
             {
               "name": "Neo L1",
+              "rarity": "UC",
+              "isInVault": true
+            },
+            {
+              "name": "Neo N25",
               "rarity": "UC",
               "isInVault": true
             },
@@ -2303,8 +2303,8 @@
               "isInVault": true
             },
             {
-              "name": "Neo N25",
-              "rarity": "C",
+              "name": "Neo H5",
+              "rarity": "UC",
               "isInVault": true
             }
           ]
@@ -2314,11 +2314,6 @@
           "relics": [
             {
               "name": "Axi M3",
-              "rarity": "UC",
-              "isInVault": true
-            },
-            {
-              "name": "Axi N14",
               "rarity": "UC",
               "isInVault": true
             },
@@ -2334,6 +2329,11 @@
             },
             {
               "name": "Meso S8",
+              "rarity": "UC",
+              "isInVault": true
+            },
+            {
+              "name": "Neo H5",
               "rarity": "UC",
               "isInVault": true
             },
@@ -3518,6 +3518,11 @@
           "name": "Receiver",
           "relics": [
             {
+              "name": "Axi C13",
+              "rarity": "UC",
+              "isInVault": false
+            },
+            {
               "name": "Axi C9",
               "rarity": "C",
               "isInVault": true
@@ -3933,6 +3938,11 @@
           "name": "Barrel",
           "relics": [
             {
+              "name": "Axi C13",
+              "rarity": "C",
+              "isInVault": false
+            },
+            {
               "name": "Axi E2",
               "rarity": "UC",
               "isInVault": true
@@ -3944,6 +3954,11 @@
             },
             {
               "name": "Axi N10",
+              "rarity": "UC",
+              "isInVault": true
+            },
+            {
+              "name": "Axi N14",
               "rarity": "UC",
               "isInVault": true
             },
@@ -3969,11 +3984,6 @@
             },
             {
               "name": "Lith P9",
-              "rarity": "UC",
-              "isInVault": true
-            },
-            {
-              "name": "Lith S20",
               "rarity": "UC",
               "isInVault": true
             },
@@ -4328,6 +4338,11 @@
               "isInVault": false
             },
             {
+              "name": "Lith S20",
+              "rarity": "C",
+              "isInVault": true
+            },
+            {
               "name": "Meso B4",
               "rarity": "C",
               "isInVault": true
@@ -4339,11 +4354,6 @@
             },
             {
               "name": "Meso E3",
-              "rarity": "C",
-              "isInVault": true
-            },
-            {
-              "name": "Meso E8",
               "rarity": "C",
               "isInVault": true
             },
@@ -4464,6 +4474,11 @@
           "relics": [
             {
               "name": "Axi A23",
+              "rarity": "UC",
+              "isInVault": true
+            },
+            {
+              "name": "Axi B10",
               "rarity": "UC",
               "isInVault": true
             },
@@ -4613,11 +4628,6 @@
               "isInVault": true
             },
             {
-              "name": "Neo N25",
-              "rarity": "UC",
-              "isInVault": true
-            },
-            {
               "name": "Neo P5",
               "rarity": "UC",
               "isInVault": true
@@ -4641,11 +4651,6 @@
               "name": "Axi A22",
               "rarity": "C",
               "isInVault": false
-            },
-            {
-              "name": "Axi B10",
-              "rarity": "C",
-              "isInVault": true
             },
             {
               "name": "Axi B7",
@@ -4838,6 +4843,11 @@
               "isInVault": true
             },
             {
+              "name": "Neo N25",
+              "rarity": "C",
+              "isInVault": true
+            },
+            {
               "name": "Neo P10",
               "rarity": "C",
               "isInVault": true
@@ -4963,11 +4973,6 @@
               "isInVault": true
             },
             {
-              "name": "Lith S20",
-              "rarity": "C",
-              "isInVault": true
-            },
-            {
               "name": "Lith S5",
               "rarity": "C",
               "isInVault": true
@@ -5053,6 +5058,11 @@
               "isInVault": true
             },
             {
+              "name": "Neo H5",
+              "rarity": "C",
+              "isInVault": true
+            },
+            {
               "name": "Neo I2",
               "rarity": "C",
               "isInVault": true
@@ -5094,6 +5104,11 @@
           "relics": [
             {
               "name": "Axi A23",
+              "rarity": "C",
+              "isInVault": true
+            },
+            {
+              "name": "Axi B10",
               "rarity": "C",
               "isInVault": true
             },
@@ -5273,11 +5288,6 @@
               "isInVault": true
             },
             {
-              "name": "Neo H5",
-              "rarity": "C",
-              "isInVault": true
-            },
-            {
               "name": "Neo M2",
               "rarity": "C",
               "isInVault": true
@@ -5407,6 +5417,11 @@
         {
           "name": "Neuroptics Blueprint",
           "relics": [
+            {
+              "name": "Axi C13",
+              "rarity": "R",
+              "isInVault": false
+            },
             {
               "name": "Lith C13",
               "rarity": "R",
@@ -7613,11 +7628,6 @@
           "name": "Barrel",
           "relics": [
             {
-              "name": "Axi B10",
-              "rarity": "UC",
-              "isInVault": true
-            },
-            {
               "name": "Axi P8",
               "rarity": "UC",
               "isInVault": true
@@ -7629,6 +7639,11 @@
             },
             {
               "name": "Lith Q2",
+              "rarity": "UC",
+              "isInVault": true
+            },
+            {
+              "name": "Lith S20",
               "rarity": "UC",
               "isInVault": true
             },
@@ -7693,7 +7708,7 @@
               "isInVault": true
             },
             {
-              "name": "Neo N25",
+              "name": "Neo H5",
               "rarity": "C",
               "isInVault": true
             }
@@ -10266,6 +10281,11 @@
               "name": "Meso Y2",
               "rarity": "C",
               "isInVault": false
+            },
+            {
+              "name": "Neo K10",
+              "rarity": "C",
+              "isInVault": false
             }
           ]
         }
@@ -10878,12 +10898,12 @@
               "isInVault": true
             },
             {
-              "name": "Lith S20",
+              "name": "Meso B2",
               "rarity": "UC",
               "isInVault": true
             },
             {
-              "name": "Meso B2",
+              "name": "Meso E8",
               "rarity": "UC",
               "isInVault": true
             },
@@ -10973,12 +10993,12 @@
               "isInVault": true
             },
             {
-              "name": "Meso E8",
+              "name": "Neo G1",
               "rarity": "UC",
               "isInVault": true
             },
             {
-              "name": "Neo G1",
+              "name": "Neo N25",
               "rarity": "UC",
               "isInVault": true
             }
@@ -14529,7 +14549,7 @@
           "relics": [
             {
               "name": "Axi N14",
-              "rarity": "R",
+              "rarity": "UC",
               "isInVault": true
             },
             {
@@ -14583,13 +14603,13 @@
               "isInVault": true
             },
             {
-              "name": "Neo A6",
+              "name": "Meso E8",
               "rarity": "C",
               "isInVault": true
             },
             {
-              "name": "Neo N25",
-              "rarity": "UC",
+              "name": "Neo A6",
+              "rarity": "C",
               "isInVault": true
             }
           ]
@@ -14597,6 +14617,11 @@
         {
           "name": "Handle",
           "relics": [
+            {
+              "name": "Axi B10",
+              "rarity": "UC",
+              "isInVault": true
+            },
             {
               "name": "Lith C2",
               "rarity": "UC",
@@ -14621,11 +14646,6 @@
               "name": "Neo H3",
               "rarity": "UC",
               "isInVault": true
-            },
-            {
-              "name": "Neo H5",
-              "rarity": "C",
-              "isInVault": true
             }
           ]
         }
@@ -14637,11 +14657,6 @@
         {
           "name": "Blueprint",
           "relics": [
-            {
-              "name": "Axi B10",
-              "rarity": "C",
-              "isInVault": true
-            },
             {
               "name": "Lith N17",
               "rarity": "R",
@@ -14661,6 +14676,11 @@
               "name": "Neo N24",
               "rarity": "R",
               "isInVault": true
+            },
+            {
+              "name": "Neo N25",
+              "rarity": "R",
+              "isInVault": true
             }
           ]
         },
@@ -14668,8 +14688,8 @@
           "name": "Carapace",
           "relics": [
             {
-              "name": "Axi N14",
-              "rarity": "UC",
+              "name": "Axi B10",
+              "rarity": "C",
               "isInVault": true
             },
             {
@@ -14718,6 +14738,11 @@
               "isInVault": true
             },
             {
+              "name": "Axi N14",
+              "rarity": "R",
+              "isInVault": true
+            },
+            {
               "name": "Lith N15",
               "rarity": "R",
               "isInVault": true
@@ -14729,11 +14754,6 @@
             },
             {
               "name": "Lith N19",
-              "rarity": "R",
-              "isInVault": true
-            },
-            {
-              "name": "Neo N25",
               "rarity": "R",
               "isInVault": true
             }
@@ -14763,12 +14783,12 @@
               "isInVault": true
             },
             {
-              "name": "Meso V11",
+              "name": "Meso E8",
               "rarity": "UC",
               "isInVault": true
             },
             {
-              "name": "Neo H5",
+              "name": "Meso V11",
               "rarity": "UC",
               "isInVault": true
             },
@@ -19223,6 +19243,11 @@
           "name": "Handle",
           "relics": [
             {
+              "name": "Axi C13",
+              "rarity": "C",
+              "isInVault": false
+            },
+            {
               "name": "Meso A12",
               "rarity": "C",
               "isInVault": false
@@ -19664,7 +19689,7 @@
             },
             {
               "name": "Lith S20",
-              "rarity": "R",
+              "rarity": "UC",
               "isInVault": true
             },
             {
@@ -19703,8 +19728,8 @@
               "isInVault": true
             },
             {
-              "name": "Neo H5",
-              "rarity": "UC",
+              "name": "Lith S20",
+              "rarity": "R",
               "isInVault": true
             },
             {
@@ -19768,11 +19793,6 @@
           "name": "Systems Blueprint",
           "relics": [
             {
-              "name": "Axi B10",
-              "rarity": "UC",
-              "isInVault": true
-            },
-            {
               "name": "Lith A7",
               "rarity": "C",
               "isInVault": true
@@ -19804,6 +19824,11 @@
             },
             {
               "name": "Meso G8",
+              "rarity": "C",
+              "isInVault": true
+            },
+            {
+              "name": "Neo N25",
               "rarity": "C",
               "isInVault": true
             }
@@ -23464,6 +23489,11 @@
           "relics": [
             {
               "name": "Axi A21",
+              "rarity": "UC",
+              "isInVault": false
+            },
+            {
+              "name": "Axi C13",
               "rarity": "UC",
               "isInVault": false
             },
